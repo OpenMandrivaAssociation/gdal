@@ -31,7 +31,7 @@
 Summary:	The Geospatial Data Abstraction Library (GDAL)
 Name:		gdal
 Version:	3.13.3
-Release:	8
+Release:	9
 Group:		Sciences/Geosciences
 License:	MIT
 Url:		https://gdal.org/
